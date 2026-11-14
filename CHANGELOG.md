@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Run CI in a clean virtual environment on Windows and Linux.
+- Wait for the Docker health check before verifying Streamlit from the runner.
+
 ## 0.1.0
 
 - Trace findings to stable source IDs and matching excerpt text.
