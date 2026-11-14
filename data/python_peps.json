@@ -1,0 +1,322 @@
+{
+  "edition": "python-peps-v1",
+  "sources": {
+    "649": {
+      "title": "PEP 649 · Deferred annotations",
+      "url": "https://peps.python.org/pep-0649/#abstract",
+      "content": "It adds a new internal mechanism for lazily computing annotations on demand, via a new object method called __annotate__.",
+      "origin": "official_pep_excerpt"
+    },
+    "654": {
+      "title": "PEP 654 · Exception groups",
+      "url": "https://peps.python.org/pep-0654/#abstract",
+      "content": "the ExceptionGroup, which represents a group of unrelated exceptions being propagated together.",
+      "origin": "official_pep_excerpt"
+    },
+    "655": {
+      "title": "PEP 655 · TypedDict keys",
+      "url": "https://peps.python.org/pep-0655/#abstract",
+      "content": "This PEP introduces two new type qualifiers, typing.Required and typing.NotRequired, which allow defining a single TypedDict with a mix of both required and potentially-missing keys:",
+      "origin": "official_pep_excerpt"
+    },
+    "667": {
+      "title": "PEP 667 · Local variables",
+      "url": "https://peps.python.org/pep-0667/#abstract",
+      "content": "Modifications to frame.f_locals will always be visible in the underlying variables.",
+      "origin": "official_pep_excerpt"
+    },
+    "669": {
+      "title": "PEP 669 · Low impact monitoring",
+      "url": "https://peps.python.org/pep-0669/#abstract",
+      "content": "A sys.monitoring namespace will be added, which will contain the relevant functions and constants.",
+      "origin": "official_pep_excerpt"
+    },
+    "680": {
+      "title": "PEP 680 · TOML parsing",
+      "url": "https://peps.python.org/pep-0680/#abstract",
+      "content": "This PEP proposes adding the tomllib module to the standard library for parsing TOML",
+      "origin": "official_pep_excerpt"
+    },
+    "695": {
+      "title": "PEP 695 · Generic type aliases",
+      "url": "https://peps.python.org/pep-0695/#generic-type-alias",
+      "content": "We propose to introduce a new statement for declaring type aliases.",
+      "origin": "official_pep_excerpt"
+    },
+    "701": {
+      "title": "PEP 701 · f-string grammar",
+      "url": "https://peps.python.org/pep-0701/#specification",
+      "content": "The formal proposed PEG grammar specification for f-strings is",
+      "origin": "official_pep_excerpt"
+    },
+    "750": {
+      "title": "PEP 750 · Template strings",
+      "url": "https://peps.python.org/pep-0750/#template-string-literals",
+      "content": "These literals resolve to a new type, Template, found in the standard library module string.templatelib.",
+      "origin": "official_pep_excerpt"
+    }
+  },
+  "cases": [
+    {
+      "id": "en-01",
+      "question": "What is the standard-library module for parsing TOML called?",
+      "sources": [
+        "680",
+        "654"
+      ],
+      "reference_claims": [
+        {
+          "text": "The standard library module for parsing TOML is tomllib.",
+          "source": "680"
+        }
+      ]
+    },
+    {
+      "id": "fa-01",
+      "question": "نام ماژول کتابخانهٔ استاندارد پایتون برای خواندن TOML چیست؟",
+      "sources": [
+        "680",
+        "669"
+      ],
+      "reference_claims": [
+        {
+          "text": "ماژول tomllib برای خواندن TOML در کتابخانهٔ استاندارد پایتون قرار دارد.",
+          "source": "680"
+        }
+      ]
+    },
+    {
+      "id": "en-02",
+      "question": "What does an ExceptionGroup represent?",
+      "sources": [
+        "654",
+        "680"
+      ],
+      "reference_claims": [
+        {
+          "text": "An ExceptionGroup represents multiple unrelated exceptions being propagated together.",
+          "source": "654"
+        }
+      ]
+    },
+    {
+      "id": "fa-02",
+      "question": "ExceptionGroup در پایتون نمایندهٔ چیست؟",
+      "sources": [
+        "654",
+        "667"
+      ],
+      "reference_claims": [
+        {
+          "text": "ExceptionGroup گروهی از استثناهای نامرتبط را نشان می‌دهد که با هم منتشر می‌شوند.",
+          "source": "654"
+        }
+      ]
+    },
+    {
+      "id": "en-03",
+      "question": "What namespace contains the functions and constants described in the low-impact monitoring PEP?",
+      "sources": [
+        "669",
+        "680"
+      ],
+      "reference_claims": [
+        {
+          "text": "The low-impact monitoring functions and constants are in sys.monitoring.",
+          "source": "669"
+        }
+      ]
+    },
+    {
+      "id": "fa-03",
+      "question": "نام فضای نام قابلیت پایش کم‌هزینه در CPython چیست؟",
+      "sources": [
+        "669",
+        "654"
+      ],
+      "reference_claims": [
+        {
+          "text": "نام فضای نام این قابلیت sys.monitoring است.",
+          "source": "669"
+        }
+      ]
+    },
+    {
+      "id": "en-04",
+      "question": "What change does PEP 695 propose for declaring type aliases?",
+      "sources": [
+        "695",
+        "655"
+      ],
+      "reference_claims": [
+        {
+          "text": "PEP 695 introduces a new statement for declaring type aliases.",
+          "source": "695"
+        }
+      ]
+    },
+    {
+      "id": "fa-04",
+      "question": "PEP 695 برای تعریف نام مستعار نوع چه تغییری پیشنهاد می‌کند؟",
+      "sources": [
+        "695",
+        "701"
+      ],
+      "reference_claims": [
+        {
+          "text": "PEP 695 یک دستور جدید برای تعریف نام مستعار نوع پیشنهاد می‌کند.",
+          "source": "695"
+        }
+      ]
+    },
+    {
+      "id": "en-05",
+      "question": "What qualifiers can mark individual TypedDict items as required or potentially missing?",
+      "sources": [
+        "655",
+        "695"
+      ],
+      "reference_claims": [
+        {
+          "text": "typing.Required and typing.NotRequired mark individual TypedDict items as required and potentially missing, respectively.",
+          "source": "655"
+        }
+      ]
+    },
+    {
+      "id": "fa-05",
+      "question": "با کدام دو ابزار typing می‌توان الزامی یا قابل حذف بودن کلید یک TypedDict را مشخص کرد؟",
+      "sources": [
+        "655",
+        "695"
+      ],
+      "reference_claims": [
+        {
+          "text": "برای این کار به‌ترتیب از typing.Required و typing.NotRequired استفاده می‌شود.",
+          "source": "655"
+        }
+      ]
+    },
+    {
+      "id": "en-06",
+      "question": "How do modifications to frame.f_locals affect the underlying variables?",
+      "sources": [
+        "667",
+        "669"
+      ],
+      "reference_claims": [
+        {
+          "text": "Modifications to frame.f_locals are visible in the underlying variables.",
+          "source": "667"
+        }
+      ]
+    },
+    {
+      "id": "fa-06",
+      "question": "طبق PEP 667، تغییرات frame.f_locals چه اثری روی متغیرهای محلی دارند؟",
+      "sources": [
+        "667",
+        "649"
+      ],
+      "reference_claims": [
+        {
+          "text": "تغییرات frame.f_locals در متغیرهای محلیِ زیربنایی دیده می‌شوند.",
+          "source": "667"
+        }
+      ]
+    },
+    {
+      "id": "en-07",
+      "question": "What does PEP 701 propose for the grammar of f-strings?",
+      "sources": [
+        "701",
+        "695"
+      ],
+      "reference_claims": [
+        {
+          "text": "PEP 701 specifies a formal PEG grammar for f-strings.",
+          "source": "701"
+        }
+      ]
+    },
+    {
+      "id": "fa-07",
+      "question": "هدف PEP 701 برای دستور زبان f-string چیست؟",
+      "sources": [
+        "701",
+        "649"
+      ],
+      "reference_claims": [
+        {
+          "text": "PEP 701 دستور زبان رسمی PEG را برای f-string مشخص می‌کند.",
+          "source": "701"
+        }
+      ]
+    },
+    {
+      "id": "en-08",
+      "question": "What is the module named in PEP 750 for template strings?",
+      "sources": [
+        "750",
+        "701"
+      ],
+      "reference_claims": [
+        {
+          "text": "The standard library module for template strings is string.templatelib.",
+          "source": "750"
+        }
+      ]
+    },
+    {
+      "id": "fa-08",
+      "question": "در PEP 750 نام ماژول کتابخانهٔ استاندارد برای template strings چیست؟",
+      "sources": [
+        "750",
+        "680"
+      ],
+      "reference_claims": [
+        {
+          "text": "نام این ماژول string.templatelib است.",
+          "source": "750"
+        }
+      ]
+    },
+    {
+      "id": "en-09",
+      "question": "What is the maximum supported TOML file size in megabytes under these excerpts?",
+      "sources": [
+        "680",
+        "654"
+      ],
+      "reference_claims": []
+    },
+    {
+      "id": "fa-09",
+      "question": "براساس این منابع، سربار sys.monitoring روی یک سرور مشخص چند درصد است؟",
+      "sources": [
+        "669",
+        "667"
+      ],
+      "reference_claims": []
+    },
+    {
+      "id": "en-10",
+      "question": "What day and time will Python 3.16.1 be published in UTC?",
+      "sources": [
+        "750",
+        "649"
+      ],
+      "reference_claims": []
+    },
+    {
+      "id": "fa-10",
+      "question": "کدام نسخه از PyPy در سال ۲۰۲۷ ویژگی‌های PEP 695 را پیاده می‌کند؟",
+      "sources": [
+        "695",
+        "655"
+      ],
+      "reference_claims": []
+    }
+  ],
+  "checked_date": "2026-11-14"
+}

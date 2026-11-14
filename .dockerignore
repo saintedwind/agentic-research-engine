@@ -1,0 +1,15 @@
+*
+!app.py
+!requirements.txt
+!agents/
+!agents/*.py
+!core/
+!core/*.py
+!tools/
+!tools/*.py
+!data/
+!data/python_peps.json
+!.streamlit/
+!.streamlit/config.toml
+!reports/
+!reports/qwen3-local-evaluation.json

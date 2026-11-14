@@ -1,0 +1,956 @@
+{
+  "suite": "python-peps-v1",
+  "model": "qwen3-local",
+  "temperature": 0,
+  "max_output_tokens": 400,
+  "max_revisions": 1,
+  "run_utc": "2026-11-14T16:11:37+00:00",
+  "answerable_cases": 16,
+  "insufficient_evidence_cases": 4,
+  "median_seconds": 4.265,
+  "totals": {
+    "initial": {
+      "expected_source_hits": 7,
+      "citation_error_runs": 2,
+      "explicit_abstentions": 4,
+      "unsupported_answers": 0
+    },
+    "final": {
+      "expected_source_hits": 5,
+      "citation_error_runs": 3,
+      "explicit_abstentions": 4,
+      "unsupported_answers": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "en-01",
+      "question": "What is the standard-library module for parsing TOML called?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0680/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "The standard-library module for parsing TOML is called tomllib.",
+            "citations": [
+              {
+                "source_id": "S6af2745fcd",
+                "quote": "This PEP proposes adding the tomllib module to the standard library for parsing TOML"
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "The standard-library module for parsing TOML is called tomllib.",
+            "citations": [
+              {
+                "source_id": "S6af2745fcd",
+                "quote": "This PEP proposes adding the tomllib module to the standard library for parsing TOML"
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "approved",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "status": "approved",
+      "review_feedback": "The claim is supported by the evidence from PEP 680, which states that the tomllib module is added to the standard library for parsing TOML.",
+      "revisions": 0,
+      "seconds": 9.149,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 4.307,
+          "input_tokens": 299,
+          "output_tokens": 76,
+          "total_tokens": 375
+        },
+        {
+          "step": "review",
+          "seconds": 2.9114,
+          "input_tokens": 289,
+          "output_tokens": 50,
+          "total_tokens": 339
+        }
+      ]
+    },
+    {
+      "id": "fa-01",
+      "question": "نام ماژول کتابخانهٔ استاندارد پایتون برای خواندن TOML چیست؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0680/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.234,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.2063,
+          "input_tokens": 320,
+          "output_tokens": 17,
+          "total_tokens": 337
+        }
+      ]
+    },
+    {
+      "id": "en-02",
+      "question": "What does an ExceptionGroup represent?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0654/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "An ExceptionGroup represents a group of unrelated exceptions being propagated together.",
+            "citations": [
+              {
+                "source_id": "Sd5e76c64a1",
+                "quote": "the ExceptionGroup, which represents a group of unrelated exceptions being propagated together."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "An ExceptionGroup represents a group of unrelated exceptions being propagated together.",
+            "citations": [
+              {
+                "source_id": "Sd5e76c64a1",
+                "quote": "the ExceptionGroup, which represents a group of unrelated exceptions being propagated together."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "approved",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "status": "approved",
+      "review_feedback": "The claim is supported by the excerpt from PEP 654, but the evidence provided is limited to a single citation. However, the question is about the definition of ExceptionGroup, and the excerpt directly states that it represents a group of unrelated exceptions being propagated together. The feedback should focus on the specific reason for approval, not the limitations.",
+      "revisions": 0,
+      "seconds": 13.214,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 5.7907,
+          "input_tokens": 294,
+          "output_tokens": 76,
+          "total_tokens": 370
+        },
+        {
+          "step": "review",
+          "seconds": 7.3929,
+          "input_tokens": 284,
+          "output_tokens": 87,
+          "total_tokens": 371
+        }
+      ]
+    },
+    {
+      "id": "fa-02",
+      "question": "ExceptionGroup در پایتون نمایندهٔ چیست؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0654/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "ExceptionGroup در پایتون نمایندهٔ چیست؟",
+            "citations": [
+              {
+                "source_id": "Sd5e76c64a1",
+                "quote": "the ExceptionGroup, which represents a group of unrelated exceptions being propagated together."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [
+          "Claim 1 is phrased as a question."
+        ],
+        "status": "invalid_citations",
+        "abstained": false,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "ExceptionGroup در پایتون نمایندهٔ چیست؟",
+            "citations": [
+              {
+                "source_id": "Sd5e76c64a1",
+                "quote": "the ExceptionGroup, which represents a group of unrelated exceptions being propagated together."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [
+          "Claim 1 is phrased as a question."
+        ],
+        "status": "invalid_citations",
+        "abstained": false,
+        "expected_source_hit": false
+      },
+      "status": "invalid_citations",
+      "review_feedback": "Claim 1 is phrased as a question.",
+      "revisions": 1,
+      "seconds": 11.183,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 6.1285,
+          "input_tokens": 302,
+          "output_tokens": 82,
+          "total_tokens": 384
+        },
+        {
+          "step": "write",
+          "seconds": 5.0283,
+          "input_tokens": 313,
+          "output_tokens": 83,
+          "total_tokens": 396
+        }
+      ]
+    },
+    {
+      "id": "en-03",
+      "question": "What namespace contains the functions and constants described in the low-impact monitoring PEP?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0669/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "The low-impact monitoring PEP proposes adding a sys.monitoring namespace with functions and constants.",
+            "citations": [
+              {
+                "source_id": "S790eaedd8d",
+                "quote": "A sys.monitoring namespace will be added, which will contain the relevant functions and constants."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "The low-impact monitoring PEP proposes adding a sys.monitoring namespace with functions and constants.",
+            "citations": [
+              {
+                "source_id": "S790eaedd8d",
+                "quote": "A sys.monitoring namespace will be added, which will contain the relevant functions and constants."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "approved",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "status": "approved",
+      "review_feedback": "The claim is supported by the excerpt from PEP 669, which explicitly states that a sys.monitoring namespace will be added with relevant functions and constants.",
+      "revisions": 0,
+      "seconds": 11.562,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 6.2426,
+          "input_tokens": 305,
+          "output_tokens": 82,
+          "total_tokens": 387
+        },
+        {
+          "step": "review",
+          "seconds": 5.2919,
+          "input_tokens": 301,
+          "output_tokens": 50,
+          "total_tokens": 351
+        }
+      ]
+    },
+    {
+      "id": "fa-03",
+      "question": "نام فضای نام قابلیت پایش کم‌هزینه در CPython چیست؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0669/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.141,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.1152,
+          "input_tokens": 316,
+          "output_tokens": 17,
+          "total_tokens": 333
+        }
+      ]
+    },
+    {
+      "id": "en-04",
+      "question": "What change does PEP 695 propose for declaring type aliases?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0695/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.196,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.1634,
+          "input_tokens": 316,
+          "output_tokens": 19,
+          "total_tokens": 335
+        }
+      ]
+    },
+    {
+      "id": "fa-04",
+      "question": "PEP 695 برای تعریف نام مستعار نوع چه تغییری پیشنهاد می‌کند؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0695/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.236,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.2089,
+          "input_tokens": 317,
+          "output_tokens": 18,
+          "total_tokens": 335
+        }
+      ]
+    },
+    {
+      "id": "en-05",
+      "question": "What qualifiers can mark individual TypedDict items as required or potentially missing?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0655/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 4.544,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 4.5127,
+          "input_tokens": 315,
+          "output_tokens": 28,
+          "total_tokens": 343
+        }
+      ]
+    },
+    {
+      "id": "fa-05",
+      "question": "با کدام دو ابزار typing می‌توان الزامی یا قابل حذف بودن کلید یک TypedDict را مشخص کرد؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0655/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "TypedDict کلید های الزامی یا قابل حذف بودن را با دو ابزار typing.Required و typing.NotRequired مشخص می کند.",
+            "citations": [
+              {
+                "source_id": "Seb2ecd8364",
+                "quote": "This PEP introduces two new type qualifiers, typing.Required and typing.NotRequired, which allow defining a single TypedDict with a mix of both required and potentially-missing keys:"
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "با کدام دو ابزار typing می‌توان الزامی یا قابل حذف بودن کلید یک TypedDict را مشخص کرد؟",
+            "citations": [
+              {
+                "source_id": "Seb2ecd8364",
+                "quote": "This PEP introduces two new type qualifiers, typing.Required and typing.NotRequired, which allow defining a single TypedDict with a mix of both required and potentially-missing keys"
+              }
+            ]
+          }
+        ],
+        "citation_errors": [
+          "Claim 1 is phrased as a question."
+        ],
+        "status": "invalid_citations",
+        "abstained": false,
+        "expected_source_hit": false
+      },
+      "status": "invalid_citations",
+      "review_feedback": "Claim 1 is phrased as a question.",
+      "revisions": 1,
+      "seconds": 26.261,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 10.1592,
+          "input_tokens": 345,
+          "output_tokens": 122,
+          "total_tokens": 467
+        },
+        {
+          "step": "review",
+          "seconds": 8.6223,
+          "input_tokens": 381,
+          "output_tokens": 79,
+          "total_tokens": 460
+        },
+        {
+          "step": "write",
+          "seconds": 7.4484,
+          "input_tokens": 410,
+          "output_tokens": 120,
+          "total_tokens": 530
+        }
+      ]
+    },
+    {
+      "id": "en-06",
+      "question": "How do modifications to frame.f_locals affect the underlying variables?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0667/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "Modifications to frame.f_locals will always be visible in the underlying variables.",
+            "citations": [
+              {
+                "source_id": "Sdb70f8fccb",
+                "quote": "Modifications to frame.f_locals will always be visible in the underlying variables."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "Modifications to frame.f_locals will always be visible in the underlying variables.",
+            "citations": [
+              {
+                "source_id": "Sdb70f8fccb",
+                "quote": "Modifications to frame.f_locals will always be visible in the underlying variables."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "approved",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "status": "approved",
+      "review_feedback": "The claim is supported by the evidence, but the limitations note indicates a gap in the evidence.",
+      "revisions": 0,
+      "seconds": 11.245,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 5.7817,
+          "input_tokens": 296,
+          "output_tokens": 75,
+          "total_tokens": 371
+        },
+        {
+          "step": "review",
+          "seconds": 5.4361,
+          "input_tokens": 285,
+          "output_tokens": 36,
+          "total_tokens": 321
+        }
+      ]
+    },
+    {
+      "id": "fa-06",
+      "question": "طبق PEP 667، تغییرات frame.f_locals چه اثری روی متغیرهای محلی دارند؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0667/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "Modification of frame.f_locals in PEP 667 affects local variables in the underlying variables.",
+            "citations": [
+              {
+                "source_id": "Sdb70f8fccb",
+                "quote": "Modifications to frame.f_locals will always be visible in the underlying variables."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 1,
+      "seconds": 15.742,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 6.3136,
+          "input_tokens": 327,
+          "output_tokens": 81,
+          "total_tokens": 408
+        },
+        {
+          "step": "review",
+          "seconds": 6.5887,
+          "input_tokens": 321,
+          "output_tokens": 74,
+          "total_tokens": 395
+        },
+        {
+          "step": "write",
+          "seconds": 2.8089,
+          "input_tokens": 385,
+          "output_tokens": 31,
+          "total_tokens": 416
+        }
+      ]
+    },
+    {
+      "id": "en-07",
+      "question": "What does PEP 701 propose for the grammar of f-strings?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0701/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.477,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.4535,
+          "input_tokens": 297,
+          "output_tokens": 19,
+          "total_tokens": 316
+        }
+      ]
+    },
+    {
+      "id": "fa-07",
+      "question": "هدف PEP 701 برای دستور زبان f-string چیست؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0701/"
+      ],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": false
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.119,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.0921,
+          "input_tokens": 313,
+          "output_tokens": 18,
+          "total_tokens": 331
+        }
+      ]
+    },
+    {
+      "id": "en-08",
+      "question": "What is the module named in PEP 750 for template strings?",
+      "expected_sources": [
+        "https://peps.python.org/pep-0750/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "The module named in PEP 750 for template strings is string.templatelib.",
+            "citations": [
+              {
+                "source_id": "Sff85b6128c",
+                "quote": "These literals resolve to a new type, Template, found in the standard library module string.templatelib."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "awaiting_review",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "The module named in PEP 750 for template strings is string.templatelib.",
+            "citations": [
+              {
+                "source_id": "Sff85b6128c",
+                "quote": "These literals resolve to a new type, Template, found in the standard library module string.templatelib."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [],
+        "status": "approved",
+        "abstained": false,
+        "expected_source_hit": true
+      },
+      "status": "approved",
+      "review_feedback": "The claim is supported by the excerpt from PEP 750, which states that the module is 'string.templatelib'.",
+      "revisions": 0,
+      "seconds": 13.235,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 6.7704,
+          "input_tokens": 304,
+          "output_tokens": 89,
+          "total_tokens": 393
+        },
+        {
+          "step": "review",
+          "seconds": 6.4354,
+          "input_tokens": 307,
+          "output_tokens": 46,
+          "total_tokens": 353
+        }
+      ]
+    },
+    {
+      "id": "fa-08",
+      "question": "در PEP 750 نام ماژول کتابخانهٔ استاندارد برای template strings چیست؟",
+      "expected_sources": [
+        "https://peps.python.org/pep-0750/"
+      ],
+      "initial": {
+        "claims": [
+          {
+            "text": "در PEP 750 نام ماژول کتابخانهٔ استاندارد برای template strings چیست؟",
+            "citations": [
+              {
+                "source_id": "Sff85b6128c",
+                "quote": "Template, found in the standard library module string.templatelib."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [
+          "Claim 1 is phrased as a question."
+        ],
+        "status": "invalid_citations",
+        "abstained": false,
+        "expected_source_hit": false
+      },
+      "final": {
+        "claims": [
+          {
+            "text": "در PEP 750 نام ماژول کتابخانهٔ استاندارد برای template strings چیست؟",
+            "citations": [
+              {
+                "source_id": "Sff85b6128c",
+                "quote": "These literals resolve to a new type, Template, found in the standard library module string.templatelib."
+              }
+            ]
+          }
+        ],
+        "citation_errors": [
+          "Claim 1 is phrased as a question."
+        ],
+        "status": "invalid_citations",
+        "abstained": false,
+        "expected_source_hit": false
+      },
+      "status": "invalid_citations",
+      "review_feedback": "Claim 1 is phrased as a question.",
+      "revisions": 1,
+      "seconds": 13.079,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 7.0949,
+          "input_tokens": 326,
+          "output_tokens": 94,
+          "total_tokens": 420
+        },
+        {
+          "step": "write",
+          "seconds": 5.9549,
+          "input_tokens": 337,
+          "output_tokens": 102,
+          "total_tokens": 439
+        }
+      ]
+    },
+    {
+      "id": "en-09",
+      "question": "What is the maximum supported TOML file size in megabytes under these excerpts?",
+      "expected_sources": [],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.019,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 2.9951,
+          "input_tokens": 303,
+          "output_tokens": 17,
+          "total_tokens": 320
+        }
+      ]
+    },
+    {
+      "id": "fa-09",
+      "question": "براساس این منابع، سربار sys.monitoring روی یک سرور مشخص چند درصد است؟",
+      "expected_sources": [],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 2.783,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 2.752,
+          "input_tokens": 317,
+          "output_tokens": 14,
+          "total_tokens": 331
+        }
+      ]
+    },
+    {
+      "id": "en-10",
+      "question": "What day and time will Python 3.16.1 be published in UTC?",
+      "expected_sources": [],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.986,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.9591,
+          "input_tokens": 318,
+          "output_tokens": 33,
+          "total_tokens": 351
+        }
+      ]
+    },
+    {
+      "id": "fa-10",
+      "question": "کدام نسخه از PyPy در سال ۲۰۲۷ ویژگی‌های PEP 695 را پیاده می‌کند؟",
+      "expected_sources": [],
+      "initial": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "final": {
+        "claims": [],
+        "citation_errors": [],
+        "status": "insufficient_evidence",
+        "abstained": true,
+        "expected_source_hit": null
+      },
+      "status": "insufficient_evidence",
+      "review_feedback": "",
+      "revisions": 0,
+      "seconds": 3.538,
+      "usage": [
+        {
+          "step": "write",
+          "seconds": 3.5125,
+          "input_tokens": 350,
+          "output_tokens": 18,
+          "total_tokens": 368
+        }
+      ]
+    }
+  ]
+}
