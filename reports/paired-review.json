@@ -1,0 +1,96 @@
+{
+  "expected_source_coverage": {
+    "cases": 16,
+    "initial_passes": 7,
+    "final_passes": 5,
+    "pass_rate_delta": -0.125,
+    "improved": [],
+    "regressed": [
+      "fa-05",
+      "fa-06"
+    ],
+    "both_pass": [
+      "en-01",
+      "en-02",
+      "en-03",
+      "en-06",
+      "en-08"
+    ],
+    "both_fail": [
+      "fa-01",
+      "fa-02",
+      "fa-03",
+      "en-04",
+      "fa-04",
+      "en-05",
+      "en-07",
+      "fa-07",
+      "fa-08"
+    ]
+  },
+  "citation_structure": {
+    "cases": 20,
+    "initial_passes": 18,
+    "final_passes": 17,
+    "pass_rate_delta": -0.05,
+    "improved": [],
+    "regressed": [
+      "fa-05"
+    ],
+    "both_pass": [
+      "en-01",
+      "fa-01",
+      "en-02",
+      "en-03",
+      "fa-03",
+      "en-04",
+      "fa-04",
+      "en-05",
+      "en-06",
+      "fa-06",
+      "en-07",
+      "fa-07",
+      "en-08",
+      "en-09",
+      "fa-09",
+      "en-10",
+      "fa-10"
+    ],
+    "both_fail": [
+      "fa-02",
+      "fa-08"
+    ]
+  },
+  "explicit_abstention": {
+    "cases": 4,
+    "initial_passes": 4,
+    "final_passes": 4,
+    "pass_rate_delta": 0.0,
+    "improved": [],
+    "regressed": [],
+    "both_pass": [
+      "en-09",
+      "fa-09",
+      "en-10",
+      "fa-10"
+    ],
+    "both_fail": []
+  },
+  "no_claims_without_evidence": {
+    "cases": 4,
+    "initial_passes": 4,
+    "final_passes": 4,
+    "pass_rate_delta": 0.0,
+    "improved": [],
+    "regressed": [],
+    "both_pass": [
+      "en-09",
+      "fa-09",
+      "en-10",
+      "fa-10"
+    ],
+    "both_fail": []
+  },
+  "limitations": "Descriptive paired structural metrics only; not semantic accuracy, statistical significance, or a fresh model evaluation.",
+  "source_sha256": "c1f8f029922108deb0efcdbd197b78bd86834f0e6b52f1e548eadc91a93e86e6"
+}
