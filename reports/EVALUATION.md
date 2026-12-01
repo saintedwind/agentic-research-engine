@@ -26,3 +26,9 @@ python -m scripts.evaluate --model qwen3-local --output reports/local-results.js
 ```
 
 GGUF SHA-256 recorded for the local asset: `061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a`.
+
+## Paired review analysis
+
+Run `python -m scripts.compare_review reports/qwen3-local-evaluation.json --output reports/paired-review.json` to compare each saved first/final draft without inference. The output records the source file SHA-256, denominators, and IDs for improvements, regressions and unchanged outcomes. Missing comparison groups have a null rate delta, not NaN. Duplicate IDs and invalid score types are rejected; the command refuses to overwrite its input.
+
+For this saved run, expected-source coverage regresses on `fa-05` and `fa-06`, with no improvements (7/16 to 5/16; -12.5 percentage points). Citation structure regresses on `fa-05`; all four insufficient-evidence cases preserve explicit abstention. These are structural, descriptive comparisons, not semantic factuality judgments or statistical significance. No model was rerun for this analysis. [Machine-readable comparison](paired-review.json)
