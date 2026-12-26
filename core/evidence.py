@@ -73,11 +73,22 @@ def check_citations(claims: list[dict], evidence: list[dict]) -> list[str]:
     for number, claim in enumerate(claims, 1):
         if claim["text"].rstrip().endswith(("?", "؟")):
             errors.append(f"Claim {number} is phrased as a question.")
-        for citation in claim["citations"]:
-            source = by_id.get(citation["source_id"])
-            excerpt = normalize_text(citation["quote"])
+        citations = claim.get("citations")
+        if not isinstance(citations, list) or not citations:
+            errors.append(f"Claim {number} has no citations.")
+            continue
+        for citation in citations:
+            if not isinstance(citation, dict):
+                errors.append(f"Claim {number} has a malformed citation.")
+                continue
+            key = citation.get("source_id")
+            source = by_id.get(key) if isinstance(key, str) else None
+            quote_text = citation.get("quote")
+            excerpt = normalize_text(quote_text) if isinstance(quote_text, str) else ""
             if not source:
                 errors.append(f"Claim {number} cites an unavailable source.")
+            elif not excerpt:
+                errors.append(f"Claim {number} has an empty quotation.")
             elif excerpt not in source["excerpt"]:
                 errors.append(f"Claim {number} quotes text that is absent from the cited excerpt.")
     return list(dict.fromkeys(errors))

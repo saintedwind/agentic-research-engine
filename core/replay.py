@@ -61,11 +61,11 @@ def load_recorded_run() -> dict | None:
 def replay_model_report(case: dict, sources: dict, row: dict, model: str) -> dict:
     evidence = collect_evidence([{"results": case_results(case, sources)}])
     claims = row["final"]["claims"]
-    errors = check_citations(claims, evidence)
+    errors = check_citations(claims, evidence) or row["final"]["citation_errors"]
     result = {
         "topic": case["question"], "queries": [], "revision_count": row["revisions"],
-        "evidence": evidence, "claims": claims, "citation_errors": errors or row["final"]["citation_errors"],
-        "review_status": row["status"], "critique": row["review_feedback"],
+        "evidence": evidence, "claims": claims, "citation_errors": errors,
+        "review_status": "invalid_citations" if errors else row["status"], "critique": row["review_feedback"],
         "limitations": [f"Saved run from {model} using fixed PEP excerpts. Replaying uses no provider calls."],
         "elapsed_seconds": row["seconds"], "usage": row["usage"],
     }
